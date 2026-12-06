@@ -1,0 +1,11 @@
+subject,message,expected_category,expected_faq,expected_escalate
+Application crashing,My application crashes whenever I open it,Technical,FAQ 5,False
+Password reset,I forgot my password and need to reset it,Account,FAQ 2,False
+Cannot login,I cannot log in to my account,Account,FAQ 3,False
+Payment failure,My payment failed but money was deducted,Billing,FAQ 4,True
+Refund delay,I have not received my refund,Billing,FAQ 1,True
+Data security,Someone accessed my account without permission,Account,FAQ 6,True
+Application error,The application displays an error message,Technical,FAQ 5,False
+Refund status,Please check the status of my refund,Billing,FAQ 1,True
+Account login,My account login is not working,Account,FAQ 3,False
+Service outage,Our entire application service is down,Technical,None,True

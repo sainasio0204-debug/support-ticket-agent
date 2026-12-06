@@ -1,0 +1,24 @@
+
+FAQ 1: Refund Processing
+Question: How long does a refund take?
+Answer: Refunds are generally processed within 5-7 business days after approval. The time taken for the amount to appear depends on the payment provider. If the refund is overdue, check the transaction status and escalate the case to the billing team.
+
+FAQ 2: Password Reset
+Question: I forgot my password. How can I reset it?
+Answer: Open the sign-in page and select Forgot Password. Follow the instructions sent to your registered email address. If the reset email does not arrive, check your spam folder and verify your registered email.
+
+FAQ 3: Account Login
+Question: I cannot log in to my account.
+Answer: Verify that your email address and password are correct. Check whether Caps Lock is enabled and try resetting your password. If the problem continues, contact technical support.
+
+FAQ 4: Payment Failure
+Question: My payment failed but money was deducted.
+Answer: Check the transaction status before attempting another payment. Some failed transactions are reversed automatically according to the payment provider's processing timeline. If the amount is not returned within the expected period, contact the billing team with the transaction reference.
+
+FAQ 5: Application Error
+Question: The application crashes or shows an error.
+Answer: Restart the application and check your internet connection. If the error continues, record the error message, the action that caused it, and the time it occurred. Send these details to technical support.
+
+FAQ 6: Data Security
+Question: What should I do if I suspect unauthorized access to my account?
+Answer: Report the incident immediately to the security team. Follow the organization's account recovery procedure and change your password using a trusted device. Do not share passwords, verification codes, or sensitive account information.

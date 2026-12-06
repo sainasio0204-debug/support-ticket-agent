@@ -1,0 +1,7 @@
+question,expected_faq,faithful,relevant,remarks
+"My application crashes whenever I open it",FAQ 5,1,1,"Answer follows FAQ 5 instructions"
+"I forgot my password and need to reset it",FAQ 2,1,1,"Answer follows FAQ 2 instructions"
+"I cannot log in to my account",FAQ 3,1,1,"Answer follows FAQ 3 instructions"
+"My payment failed but money was deducted",FAQ 4,1,1,"Answer follows FAQ 4 instructions"
+"I have not received my refund",FAQ 1,1,1,"Answer follows FAQ 1 instructions"
+
